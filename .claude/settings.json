@@ -1,0 +1,24 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cat)",
+      "Read(//tmp/**)",
+      "Bash(npx tsc:*)",
+      "Bash(echo \"EXIT:$?\")",
+      "Bash(npm run:*)",
+      "Bash(echo \"PID: $!\")",
+      "Read(//private/tmp/**)",
+      "Bash(kill 32830)",
+      "WebSearch",
+      "WebFetch(domain:i.pinimg.com)",
+      "Bash(python3 -c \" import sys, json lines = sys.stdin.readlines\\(\\) line = lines[394] obj = json.loads\\(line\\) content = obj['message']['content'] for item in content: if isinstance\\(item, dict\\) and item.get\\('type'\\) == 'text': text = item['text'] if 'base64,' in text: b64 = text.split\\('base64,'\\)[1] print\\(b64[:100]\\) print\\('...'\\) print\\('LENGTH:', len\\(b64\\)\\) \")",
+      "Bash(python3 -c \" import sys, json, base64 lines = sys.stdin.readlines\\(\\) line = lines[394] obj = json.loads\\(line\\) content = obj['message']['content'] for item in content: if isinstance\\(item, dict\\) and item.get\\('type'\\) == 'text': text = item['text'] if 'base64,' in text: b64 = text.split\\('base64,'\\)[1].strip\\(\\) img_data = base64.b64decode\\(b64\\) with open\\('/Users/apple/Desktop/Projects/Personal/umair/pin-prompter/public/logo.png', 'wb'\\) as f: f.write\\(img_data\\) print\\('Saved logo.png, size:', len\\(img_data\\), 'bytes'\\) \")",
+      "WebFetch(domain:blog.google)",
+      "WebFetch(domain:ai.google.dev)",
+      "Bash(echo \"exit: $?\")"
+    ],
+    "additionalDirectories": [
+      "/Users/apple/Desktop/Projects/Personal/umair/pin-prompter/app"
+    ]
+  }
+}
